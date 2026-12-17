@@ -3,6 +3,51 @@
     <channel>
         <title>FnMacAssistant</title>
         <item>
+            <title>3.0.0b1</title>
+            <pubDate>Thu, 17 Dec 2026 02:08:39 -0600</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>3.0.0b1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.1</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h1>FnMacAssistant v3.0.0b1</h1>
+
+<h2>The first v3 beta brings a redesigned Fortnite launcher, guided setup, three ways to install or export Fortnite, and a dedicated Tweaks tab.</h2>
+
+<h3>Changelog</h3>
+
+<h4>Home and setup</h4>
+- Home shows your installed Fortnite version and the latest version available from the App Store. You can install, update, or launch Fortnite from there.<br>
+- The setup wizard guides you through choosing an installation method and setting up the tools it needs. You can reopen it from Home or Settings.<br>
+- When switching installation methods, you can review which existing Fortnite data containers to keep.<br>
+
+<h4>Installation methods</h4>
+- <strong>Direct Install</strong> prepares Fortnite for your Mac and signs it locally. It adapts the tools made by the team behind FnMacInstaller to provide a seamless install. It can install an already decrypted IPA without an Apple ID, and the installed copy has no seven-day signing expiry.<br>
+- <strong>Sideloading</strong> uses Sidelight to sign and install Fortnite with your Apple ID. You can save an IPA for reinstalling when free Apple signing expires.<br>
+- <strong>Export IPA</strong> creates a prepared IPA with your selected compatible tweaks for signing and installing with an external tool.<br>
+
+<h4>IPA downloads and imports</h4>
+- Download Fortnite from the App Store with IPATool and decrypt it with UnfairPlay from within the app.<br>
+- To use a decrypted IPA you already have, choose it from the IPA menu or drop it onto the window.<br>
+
+<h4>Tweaks</h4>
+- Browse compatible tweaks and choose what to include before installing or exporting. Required tweaks are selected by default. Direct install injects select compatibility tweaks by default (those made by Pardox for FnMacInstaller).<br>
+- Use <strong>Update Tweaks</strong> to apply changes to an existing installation. This will update your outdated tweaks and install newly selected ones. For Sidelight installations, this will reinstall and re-sign the app.<br>
+
+<h3>Also included in this beta</h3>
+
+<h4>Data, help, and settings</h4>
+- Data Manager stays available for managing Fortnite data<br>
+- Patch, Update Assistant, and Game Assets are now outdated. For those who wish to keep using them, enable 'Show advanced tools' in settings.<br>
+- Read release notes in the app and use the updated FAQ to find help with setup, installation, and troubleshooting.<br>
+
+<br><br>
+Thanks for using FnMacAssistant!<br>
+If you'd like to support future development, maintenance, and updates like this one, consider using code ISACUCHO in the Item Shop or in the Epic Games Store.
+]]></description>
+            <enclosure url="https://isacucho.github.io/FnMacAssistant/files/FnMacAssistant%20v3.0.0b1.zip" length="5919641" type="application/octet-stream" sparkle:edSignature="hGUrT0iupwYNhwizqTpFeO765K2ea/UO3DbdGilsGRYLsisV4WzarVtcpk2+YHxBAhEhLQ1WNrkZpu8GScTGBw=="/>
+        </item>
+        <item>
             <title>2.1.1</title>
             <pubDate>Mon, 15 Jun 2026 12:30:32 -0600</pubDate>
             <sparkle:version>11</sparkle:version>
