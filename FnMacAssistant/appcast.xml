@@ -3,14 +3,41 @@
     <channel>
         <title>FnMacAssistant</title>
         <item>
-            <title>3.0.0b1</title>
-            <pubDate>Thu, 17 Dec 2026 02:08:39 -0600</pubDate>
+            <title>3.0.0b2</title>
+            <pubDate>Fri, 18 Dec 2026 13:07:00 -0600</pubDate>
             <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>13</sparkle:version>
-            <sparkle:shortVersionString>3.0.0b1</sparkle:shortVersionString>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>3.0.0b2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.1</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h1>FnMacAssistant v3.0.0b1</h1>
+            <description><![CDATA[<h1>FnMacAssistant v3.0.0 beta 2</h1>
+
+<h2>The second v3 beta is here, with a bunch of QoL improvements and bug fixes. </h2>
+
+<h3>Changelog</h3>
+
+<h4>QoL Improvements</h4>
+- Implemented JustPatrox's Discord RPC client - enabling installs a LaunchAgent that turns on whenever the game starts and off whenever it stops. <br>
+- JustPatrox's compatibility tweaks from FnMacInstaller (FrameCompat and AudioCompat) are now available on the tweaks tab even for sideloading / exporting. Direct Install enables them by default, while sideload and export keeps them disabled by default.<br>
+- Implemented automatic info.plist SupportsTrueScreenSizeOnMac fullscreen for export / sideload.<br>
+- Removed select binary and choose iOS app from unfairplay setup once the binary has been selected / downloaded and verified.<br>
+- Implemented mobileprovision check for unfairplay-compatible app detection.<br>
+- During IPATool and Unfairplay setup, continue buttons are grayed out until the step is completed.<br>
+- Added skip button to IPATool and Unfairplay setup, explaining that without these steps FnMacAssistant will not be able to download IPA from the app store / decrypt it.<br>
+- Changing install method through settings no longer brings up the whole onboarding screen - only the install method selector.<br>
+- The URL fnmacassistant://update now opens FnMacAssistant and starts the update automatically - to be paired with FnMacBypass v44.15.0+<br>
+- Added unfairplay entry to FAQ.<br>
+
+<h4>Bug Fixes</h4>
+- Fixed an issue where FnMacAssistant would show an outdated version as latest due to Apple's cached response.<br>
+- Fixed an issue where using an external decrypted IPA and having export selected attempted to decrypt it.<br>
+- Fixed an issue where it wasn't possible to update tweaks from an install that used an IPA with previously injected tweaks.<br>
+- Fixed an issue where unfairplay setup failed to delete weather.app after setup finishes.<br>
+
+
+<h2>Beta 1 changelog below</h2>
+
+<h1>FnMacAssistant v3.0.0 beta 1</h1>
 
 <h2>The first v3 beta brings a redesigned Fortnite launcher, guided setup, three ways to install or export Fortnite, and a dedicated Tweaks tab.</h2>
 
@@ -31,7 +58,7 @@
 - To use a decrypted IPA you already have, choose it from the IPA menu or drop it onto the window.<br>
 
 <h4>Tweaks</h4>
-- Browse compatible tweaks and choose what to include before installing or exporting. Required tweaks are selected by default. Direct install injects select compatibility tweaks by default (those made by Pardox for FnMacInstaller).<br>
+- Browse compatible tweaks and choose what to include before installing or exporting. Required tweaks are selected by default. Direct install injects select compatibility tweaks by default (those made by JustPatrox for FnMacInstaller).<br>
 - Use <strong>Update Tweaks</strong> to apply changes to an existing installation. This will update your outdated tweaks and install newly selected ones. For Sidelight installations, this will reinstall and re-sign the app.<br>
 
 <h3>Also included in this beta</h3>
@@ -45,7 +72,7 @@
 Thanks for using FnMacAssistant!<br>
 If you'd like to support future development, maintenance, and updates like this one, consider using code ISACUCHO in the Item Shop or in the Epic Games Store.
 ]]></description>
-            <enclosure url="https://isacucho.github.io/FnMacAssistant/files/FnMacAssistant%20v3.0.0b1.zip" length="5919641" type="application/octet-stream" sparkle:edSignature="hGUrT0iupwYNhwizqTpFeO765K2ea/UO3DbdGilsGRYLsisV4WzarVtcpk2+YHxBAhEhLQ1WNrkZpu8GScTGBw=="/>
+            <enclosure url="https://isacucho.github.io/FnMacAssistant/files/FnMacAssistant%20v3.0.0b2.zip" length="4948215" type="application/octet-stream" sparkle:edSignature="Kd/qm1i2gFp4WBFj7xhAACKv0dnDdcpYE8WazdNb9yuhDiBzz4P0WQnomHoa75lvdxBj9HYv19gdma3/D2tbBw=="/>
         </item>
         <item>
             <title>2.1.1</title>
